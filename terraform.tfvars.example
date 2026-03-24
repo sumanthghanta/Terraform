@@ -1,0 +1,9 @@
+project_name          = "multicloud-sumanth"
+environment           = "dev"
+aws_region            = "us-east-1"
+azure_subscription_id = "00000000-0000-0000-0000-000000000000"
+azure_location        = "East US"
+admin_allowed_cidrs   = ["203.0.113.10/32"]
+
+# Optional: provide an existing public key instead of letting Terraform generate one.
+# ssh_public_key = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQ..."
